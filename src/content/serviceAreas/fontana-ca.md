@@ -1,8 +1,8 @@
 ---
 archetype: "service-area"
-title: "Restoration Services in Fontana, CA | Dry County Restoration"
+title: "Construction and Restoration Services in Fontana, CA | Dry County Restoration"
 h1: "Restoration Services in Fontana"
-meta_description: "Serving Fontana, CA with 24/7 water, fire, mold, and storm damage restoration. IICRC-certified team. Call (951) 667-9910."
+meta_description: "Construction and restoration services in Fontana, CA: water, fire, mold, and storm damage cleanup, then rebuilding and repairs. Available 24/7."
 primary_keyword: "restoration services fontana"
 secondary_keywords: ["fontana restoration company", "damage restoration fontana", "fontana disaster restoration"]
 search_intent: "local_commercial"

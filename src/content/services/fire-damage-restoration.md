@@ -1,8 +1,8 @@
 ---
 archetype: "service-landing"
-title: "24/7 Emergency Fire Damage Restoration in Corona | Dry County Restoration"
+title: "24 Hour Fire Damage Restoration in Corona | Dry County Restoration"
 h1: "24/7 Emergency Fire Damage Restoration in Corona"
-meta_description: "24/7 emergency fire damage restoration in Corona and surrounding areas. IICRC-certified, insurance billing accepted. Call (951) 667-9910."
+meta_description: "24 hour fire damage restoration in Corona: soot and smoke cleanup, odor removal, and repairs by an IICRC certified team. Insurance billing accepted."
 primary_keyword: "fire damage restoration corona"
 secondary_keywords: ["fire cleanup", "fire and smoke restoration", "structural fire damage", "post-fire restoration", "fire damage repair"]
 search_intent: "local_emergency"

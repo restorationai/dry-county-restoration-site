@@ -2,7 +2,7 @@
 archetype: "service-landing"
 title: "Carpet Cleaning in Corona | Dry County Restoration"
 h1: "Carpet Cleaning in Corona"
-meta_description: "24/7 carpet cleaning in Corona and surrounding areas. IICRC-certified, insurance billing accepted. Call (951) 667-9910."
+meta_description: "Carpet cleaning in Corona for homes and businesses: hot-water extraction, stain pre-treatment, and pet odor care from an IICRC certified team."
 primary_keyword: "carpet cleaning corona"
 secondary_keywords: ["professional carpet cleaning", "deep carpet cleaning", "carpet stain removal", "commercial carpet cleaning", "carpet sanitization"]
 search_intent: "local_specialty"

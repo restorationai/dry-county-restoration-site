@@ -1,8 +1,8 @@
 ---
 archetype: "service-area-service"
-title: "24/7 Emergency Water Damage Restoration in Anaheim, CA | Dry County Restoration"
+title: "Anaheim Water Damage Restoration | 24/7 Emergency Help"
 h1: "24/7 Emergency Water Damage Restoration in Anaheim"
-meta_description: "24/7 emergency water damage restoration in Anaheim, CA. IICRC-certified, insurance billing accepted. Call (951) 667-9910."
+meta_description: "Anaheim water damage restoration, 24/7: water extraction, structural drying, and repairs by an IICRC certified team. Insurance billing accepted."
 primary_keyword: "water damage restoration anaheim"
 secondary_keywords: ["water removal", "water extraction", "water cleanup", "structural drying", "water mitigation"]
 search_intent: "local_emergency"

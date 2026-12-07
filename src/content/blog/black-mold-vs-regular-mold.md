@@ -1,8 +1,8 @@
 ---
 archetype: "blog-post"
-title: "Black Mold vs Regular Mold: How To Tell the Difference"
+title: "Black Mold vs Regular Mold or Mildew: How To Tell Them Apart"
 h1: "Black Mold vs Regular Mold: How To Tell the Difference"
-meta_description: ""
+meta_description: "Black mold vs regular mold, mildew, or brown mold: why color is a poor clue, what you can check at home, and when mold needs professional removal."
 primary_keyword: "black mold vs regular mold how to tell the difference"
 secondary_keywords: ["mold remediation"]
 search_intent: "informational_health"
@@ -27,6 +27,12 @@ Mold comes in nearly every color, black, green, white, gray, orange, pink, and b
 *Stachybotrys chartarum*, the one people mean when they say "black mold", is indeed dark greenish-black, but it has a very specific growth profile. It requires material that stays wet for an extended period (typically more than a week of sustained moisture), it tends to grow in a slimy layer rather than a fuzzy one, and it favors cellulose-rich materials like drywall paper, ceiling tiles, and wood. If you have a stain that appeared after a brief humidity spike and feels powdery or fuzzy to the touch, it is almost certainly not *Stachybotrys*.
 
 The practical takeaway: don't let color be your only data point.
+
+## Black Mold vs Mildew, and Brown Mold vs Black Mold
+
+Mildew is the everyday name for mold in an early, flat stage of growth on a surface. It usually looks powdery or fuzzy, is white, gray, or light yellow, and sits on top of tile, grout, window sills, or fabric. It wipes off with a household cleaner and comes back if the surface stays damp. Growth that is black, green, or brown and looks slimy, raised, or blotchy, or that has worked into drywall, wood, or carpet backing, has usually been there longer and has spread into the material itself.
+
+Brown mold and black mold (or black mould, as it is spelled in the UK) are judged the same way: by where it grows, how much of it there is, and whether the moisture behind it has been fixed, not by the shade. A dark patch on a bathroom ceiling and a brown stain spreading from a slow leak under a sink both point to a moisture problem that needs to be found and dried.
 
 ## What You Can Actually Observe at Home
 
