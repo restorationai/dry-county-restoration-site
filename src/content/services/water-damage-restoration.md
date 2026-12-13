@@ -45,7 +45,7 @@ The most common failure in water damage work is stopping at what's visible. A fl
 
 A second common problem is under-equipping a job to reduce cost. Drying is a function of airflow, dehumidification capacity, and time. Placing two air movers in a room that needs six doesn't save the homeowner money, it extends the drying window, increases the risk of secondary damage, and produces a drying log that won't hold up to adjuster review.
 
-Insurance adjusters reviewing water damage claims look specifically at daily moisture logs, equipment placement documentation, and whether the drying scope matched the mapped wet zone. Gaps in that documentation create disputes at settlement. The IICRC WRT and ASD certifications held by Dry County Restoration's crew reflect training in exactly this documentation and drying science, not just equipment operation.
+Insurance adjusters reviewing water damage claims look specifically at daily moisture logs, equipment placement documentation, and whether the drying scope matched the mapped wet zone. Gaps in that documentation create disputes at settlement. Dry County Restoration's crew is trained in exactly this documentation and drying science, not just equipment operation.
 
 ## Seasonal and regional considerations
 

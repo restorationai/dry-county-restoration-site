@@ -34,7 +34,7 @@ Every storm loss is different, but the sequence of decisions matters. When we ar
 
 Once the site is safe, we document everything photographically and with moisture mapping before a single piece of material is moved. That documentation is what your insurance adjuster needs to process the claim accurately. From there, the process moves through debris removal, temporary weatherproofing (tarping, board-up, or emergency roof covering), structural drying with commercial desiccant and refrigerant dehumidifiers, and then controlled demolition of materials that cannot be saved, wet insulation, saturated drywall, or compromised sheathing.
 
-As an IICRC Certified Firm with technicians holding Water Restoration Technician (WRT) and Applied Structural Drying (ASD) credentials, we dry to the IICRC S500 standard rather than stopping when surfaces feel dry to the touch.
+As an IICRC Certified Firm, we dry to the IICRC S500 standard rather than stopping when surfaces feel dry to the touch.
 
 ## Reaching Fullerton from Corona
 

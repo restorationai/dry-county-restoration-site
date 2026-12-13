@@ -60,7 +60,7 @@ A burst pipe is manageable when the right people get the right calls in the righ
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm (License #1083555) based in Corona, CA, serving the Inland Empire since 2020. Their crews hold IICRC WRT, ASD, and AMRT credentials and operate 24/7 for water damage restoration, water extraction, structural drying, and related cleanup across Corona, Riverside, and Chino. The company is licensed and insured and holds a 5.0 Google rating across 98 reviews.
+Dry County Restoration is an IICRC Certified Firm (License #1083555) based in Corona, CA, serving the Inland Empire since 2020. Their crews operate 24/7 for water damage restoration, water extraction, structural drying, and related cleanup across Corona, Riverside, and Chino. The company is licensed and insured and holds a 5.0 Google rating across 98 reviews.
 
 ## Video Transcript
 

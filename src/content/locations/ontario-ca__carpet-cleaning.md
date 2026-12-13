@@ -40,7 +40,7 @@ From there, the process follows a consistent sequence:
 4. **Spot treatment**, targeted work on any stains that didn't fully release in the main pass, using enzyme-based or oxidizing agents matched to the stain chemistry.
 5. **Grooming and speed-dry**, pile is groomed directionally and airflow is set to accelerate drying, important in Ontario's low-humidity environment where fast drying is achievable but still requires active management to prevent wicking.
 
-Dry County Restoration is an IICRC Certified Firm, and the technicians on your job carry individual IICRC credentials, that means the cleaning protocols we follow are grounded in industry standards, not improvised on-site.
+Dry County Restoration is an IICRC Certified Firm, which means the cleaning protocols we follow are grounded in industry standards, not improvised on-site.
 
 ## Reaching Ontario from Corona
 

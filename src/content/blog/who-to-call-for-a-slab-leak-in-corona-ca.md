@@ -60,4 +60,4 @@ A slab leak rarely announces itself clearly, which is exactly why it's worth cal
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the surrounding Inland Empire since 2020, holding California contractor license #1083555 (verify at the [CSLB license lookup](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx)). Its technicians carry IICRC WRT, ASD, and AMRT credentials and operate 24/7 across water leak detection, emergency plumbing, water damage restoration, and mold remediation, among other services. The company holds a 5.0 Google rating across 97 reviews.
+Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the surrounding Inland Empire since 2020, holding California contractor license #1083555 (verify at the [CSLB license lookup](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx)). Its technicians operate 24/7 across water leak detection, emergency plumbing, water damage restoration, and mold remediation, among other services. The company holds a 5.0 Google rating across 97 reviews.

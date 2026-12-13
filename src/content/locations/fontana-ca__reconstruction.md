@@ -32,7 +32,7 @@ We start with a structural assessment that documents what mitigation and demolit
 
 ## Fontana Insurance & HOA Coordination
 
-A good number of Fontana's newer developments carry active homeowners associations with their own exterior-finish and fencing requirements, which can add a layer of approval on top of city permitting for anything visible from the street. We photograph and document damage and rebuild progress in a format that works for both insurance adjusters and HOA architectural review committees, so you're not caught re-doing paperwork twice. Our crews are OSHA trained and operate under an IICRC Certified Firm structure, with technicians holding WRT, ASD, and AMRT certifications where the rebuild follows water or mold mitigation work. Dry County Restoration is California-licensed, contractor #1083555, which matters when a carrier or HOA board asks who's doing the structural work before releasing funds.
+A good number of Fontana's newer developments carry active homeowners associations with their own exterior-finish and fencing requirements, which can add a layer of approval on top of city permitting for anything visible from the street. We photograph and document damage and rebuild progress in a format that works for both insurance adjusters and HOA architectural review committees, so you're not caught re-doing paperwork twice. Our crews are OSHA trained and operate under an IICRC Certified Firm structure. Dry County Restoration is California-licensed, contractor #1083555, which matters when a carrier or HOA board asks who's doing the structural work before releasing funds.
 
 ## Local note
 

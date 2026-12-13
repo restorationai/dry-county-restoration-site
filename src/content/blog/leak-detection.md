@@ -63,4 +63,4 @@ Dry County Restoration runs leak detection as a first step on water damage and b
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm (WRT, ASD, AMRT) licensed and insured (CA license #1083555), founded in 2020 and based in Corona, CA. The company operates 24/7 and serves Corona, Riverside, Anaheim, Santa Ana, and surrounding Inland Empire and Orange County communities with water damage restoration, water leak detection, burst pipe repair, mold remediation, fire and smoke restoration, and reconstruction services.
+Dry County Restoration is an IICRC Certified Firm, licensed and insured (CA license #1083555), founded in 2020 and based in Corona, CA. The company operates 24/7 and serves Corona, Riverside, Anaheim, Santa Ana, and surrounding Inland Empire and Orange County communities with water damage restoration, water leak detection, burst pipe repair, mold remediation, fire and smoke restoration, and reconstruction services.

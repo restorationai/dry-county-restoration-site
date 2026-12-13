@@ -72,7 +72,7 @@ Any one of these on its own might be an oversight. More than one is a reason to 
 
 Every contractor working in your home should carry an active California license you can confirm in under a minute. The [CSLB's Check License tool](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx) lets you enter a license number and see its status, classification, and any disciplinary history.
 
-Dry County Restoration's license (#1083555) is verifiable through that same tool, along with IICRC Certified Firm status and WRT, ASD, and AMRT certifications. A company that hesitates to give you a license number before work starts isn't one you want handling Category 3 water in your home.
+Dry County Restoration's license (#1083555) is verifiable through that same tool, along with IICRC Certified Firm status. A company that hesitates to give you a license number before work starts isn't one you want handling Category 3 water in your home.
 
 If you're dealing with a sewage backup in Corona right now, our [sewage cleanup page](/services/sewage-cleanup/) walks through what a containment-first job actually looks like, and how it connects to broader [water damage restoration](/services/water-damage-restoration/) and [odor removal](/services/odor-removal/) once the contaminated materials are out. [Call Dry County Restoration at (951) 667-9910](tel:+19516679910) for a documented assessment before anyone signs anything.
 
@@ -80,7 +80,7 @@ If you're dealing with a sewage backup in Corona right now, our [sewage cleanup 
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm founded in 2020, holding IICRC WRT, ASD, and AMRT certifications and California contractor license #1083555, verifiable through the CSLB. The company operates from offices in Corona, CA, serving the Inland Empire, and in Boerne, TX, and answers calls 24/7. Dry County handles water, fire, mold, sewage, and storm restoration across the region it serves.
+Dry County Restoration is an IICRC Certified Firm founded in 2020, holding California contractor license #1083555, verifiable through the CSLB. The company operates from offices in Corona, CA, serving the Inland Empire, and in Boerne, TX, and answers calls 24/7. Dry County handles water, fire, mold, sewage, and storm restoration across the region it serves.
 
 ## Video Transcript
 

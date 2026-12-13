@@ -20,7 +20,7 @@ state: "CA"
 service_display: "Storm Damage Restoration"
 rendered: true
 ---
-Southern California's reputation for mild weather can make storm season feel like a distant concern, until a Pacific atmospheric river stalls over the Santa Ana Mountains and Anaheim absorbs hours of rainfall on soil that's spent months baked hard and nearly impermeable. When that happens, water doesn't soak in; it runs fast, pools against foundations, and forces its way through any gap a structure offers. Dry County Restoration responds 24/7 to storm damage calls across Anaheim, dispatching from Corona with IICRC-certified crews trained in water intrusion, structural drying, and post-storm debris assessment.
+Southern California's reputation for mild weather can make storm season feel like a distant concern, until a Pacific atmospheric river stalls over the Santa Ana Mountains and Anaheim absorbs hours of rainfall on soil that's spent months baked hard and nearly impermeable. When that happens, water doesn't soak in; it runs fast, pools against foundations, and forces its way through any gap a structure offers. Dry County Restoration responds 24/7 to storm damage calls across Anaheim, dispatching from Corona with crews trained in water intrusion, structural drying, and post-storm debris assessment.
 
 ## Why Anaheim Properties Are Vulnerable After Major Storms
 

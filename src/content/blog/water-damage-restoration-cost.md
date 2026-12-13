@@ -87,10 +87,10 @@ If mold is discovered during the process, that becomes a separate scope. You can
 
 If you have an active water loss, the most expensive thing you can do is wait. Every hour of additional saturation increases the likelihood of demolition, extended drying, and mold growth. The steps that protect both your home and your claim are the same: stop the water source, extract standing water if you can, document with photos before anything is moved, and call a restoration company.
 
-Dry County Restoration is available 24/7 at (951) 667-9910. They provide a written scope of work before any work begins, and their IICRC-certified technicians handle the insurance documentation from day one. Request a [water damage assessment](/contact/) or learn more about the [water damage restoration process](/services/water-damage-restoration/).
+Dry County Restoration is available 24/7 at (951) 667-9910. They provide a written scope of work before any work begins, and their technicians handle the insurance documentation from day one. Request a [water damage assessment](/contact/) or learn more about the [water damage restoration process](/services/water-damage-restoration/).
 
 ---
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC-certified firm serving Corona, Riverside, Anaheim, Ontario, and all of Southern California since 2020 (CA License 1083555). Their technicians hold IICRC certifications in Water Damage Restoration (WRT), Applied Structural Drying (ASD), and Applied Microbial Remediation (AMRT). The company is locally owned, licensed, insured, and available 24/7 for water damage restoration, mold remediation, fire damage restoration, sewage cleanup, storm damage restoration, emergency board-up and tarping, contents restoration, and general contracting.
+Dry County Restoration is an IICRC-certified firm serving Corona, Riverside, Anaheim, Ontario, and all of Southern California since 2020 (CA License 1083555). The company is locally owned, licensed, insured, and available 24/7 for water damage restoration, mold remediation, fire damage restoration, sewage cleanup, storm damage restoration, emergency board-up and tarping, contents restoration, and general contracting.

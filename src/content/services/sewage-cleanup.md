@@ -50,7 +50,7 @@ A second common failure is incomplete extraction before drying equipment is plac
 
 Insurance adjusters on sewage losses look specifically for documentation of the contamination category, the moisture readings taken before and after, a clear demolition scope with photographs, and evidence that EPA-registered disinfectants were used at label dwell times, not just sprayed and wiped. An undocumented or under-documented sewage job frequently results in a disputed claim or a supplement fight months later when odor or mold returns.
 
-Dry County Restoration is an IICRC Certified Firm with technicians holding IICRC Water Restoration Technician (WRT) and Applied Structural Drying (ASD) credentials, and the team is OSHA trained. License #1083555. Documentation is built into every step of the process, not added afterward.
+Dry County Restoration is an IICRC Certified Firm, and the team is OSHA trained. License #1083555. Documentation is built into every step of the process, not added afterward.
 
 ## Seasonal and regional considerations
 

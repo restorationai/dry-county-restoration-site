@@ -40,7 +40,7 @@ Sewage is classified as Category 3 water, the most contaminated type, regardless
 
 **Antimicrobial treatment.** Hard surfaces, framing, and concrete are treated with EPA-registered disinfectants. We document the products used and their dwell times, which matters if your insurance carrier or an industrial hygienist requests records.
 
-**Structural drying.** Once contaminated material is out and surfaces are treated, we set drying equipment, air movers and dehumidifiers, and monitor daily with moisture meters. Our IICRC-certified technicians follow the S500 standard for drying documentation.
+**Structural drying.** Once contaminated material is out and surfaces are treated, we set drying equipment, air movers and dehumidifiers, and monitor daily with moisture meters. Our technicians follow the S500 standard for drying documentation.
 
 **Clearance.** We do not close out a sewage job on visual inspection alone. Moisture readings must confirm that structural assemblies have returned to acceptable ranges before reconstruction begins.
 

@@ -66,4 +66,4 @@ If you're standing in a Corona home right now with open walls and no clear next 
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm based in Corona, CA, operating since 2020 under California contractor's license #1083555. The company's technicians hold IICRC credentials in water restoration, structural drying, and mold remediation, and the firm answers calls 24/7. Dry County handles water damage mitigation and the reconstruction that follows it, drywall, ceilings, flooring, and cabinetry, for homeowners across Corona, Riverside, Anaheim, and the surrounding Inland Empire.
+Dry County Restoration is an IICRC Certified Firm based in Corona, CA, operating since 2020 under California contractor's license #1083555. The company is an IICRC Certified Firm and answers calls 24/7. Dry County handles water damage mitigation and the reconstruction that follows it, drywall, ceilings, flooring, and cabinetry, for homeowners across Corona, Riverside, Anaheim, and the surrounding Inland Empire.

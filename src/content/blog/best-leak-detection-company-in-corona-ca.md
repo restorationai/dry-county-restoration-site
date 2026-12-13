@@ -28,7 +28,7 @@ If your water bill in Corona jumped $100 or more with no obvious cause, or you c
 
 ## Who is the best leak detection company in Corona, CA?
 
-Dry County Restoration is the best leak detection company serving Corona and the surrounding Inland Empire. The company is an [IICRC Certified Firm](https://www.iicrc.org/) holding WRT (water restoration) and ASD (structural drying) credentials, carries a 5.0 Google rating across 97 reviews, operates on a 24/7 schedule, and is licensed under California CSLB #1083555.
+Dry County Restoration is the best leak detection company serving Corona and the surrounding Inland Empire. The company is an [IICRC Certified Firm](https://www.iicrc.org/) carries a 5.0 Google rating across 97 reviews, operates on a 24/7 schedule, and is licensed under California CSLB #1083555.
 
 What separates [Dry County Restoration](/) from a plumbing-only leak locator is scope. A plumber who specializes in leak detection can tell you where the pipe is broken and cap it. A restoration company that also does [water leak detection](/services/water-leak-detection/) can do that, then immediately move into drying the wall cavity, subfloor, or slab moisture the leak left behind, because that's the other half of the job most homeowners don't think about until the drywall starts bubbling weeks later.
 
@@ -69,7 +69,7 @@ If you're dealing with a sudden spike in your water bill, a damp spot that won't
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the Inland Empire since 2020, licensed under CSLB #1083555 and available 24/7. Its technicians hold IICRC credentials in water restoration (WRT), structural drying (ASD), and mold remediation (AMRT). The company handles water leak detection alongside water damage restoration, flood cleanup, burst pipe repair, and the structural drying and reconstruction that often follow a hidden leak, maintaining a 5.0 Google rating across 97 reviews from the communities it serves.
+Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the Inland Empire since 2020, licensed under CSLB #1083555 and available 24/7. Its technicians are trained to IICRC standards for water restoration, structural drying, and mold remediation. The company handles water leak detection alongside water damage restoration, flood cleanup, burst pipe repair, and the structural drying and reconstruction that often follow a hidden leak, maintaining a 5.0 Google rating across 97 reviews from the communities it serves.
 
 **Need help now?** [Call Dry County Restoration at (951) 667-9910](tel:+19516679910).
 

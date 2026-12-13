@@ -81,10 +81,10 @@ Beyond mold, water that sits migrates. It follows gravity and capillary action i
 
 If you're also seeing signs of mold after a water event, the post on [signs of hidden mold](/blog/signs-of-hidden-mold/) walks through what to look for before it becomes a larger problem.
 
-Dry County Restoration responds to water damage calls in Chino around the clock. Their IICRC-certified crews handle extraction, structural drying, mold remediation, and the full documentation package your insurance adjuster will need. Call (951) 667-9910 to reach them any time, or [request a water damage assessment](/services/water-damage-restoration/) online.
+Dry County Restoration responds to water damage calls in Chino around the clock. Their crews handle extraction, structural drying, mold remediation, and the full documentation package your insurance adjuster will need. Call (951) 667-9910 to reach them any time, or [request a water damage assessment](/services/water-damage-restoration/) online.
 
 ---
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC-certified firm based in Corona, CA, serving Chino and the broader Inland Empire since 2020 (CA License 1083555). Their certifications include WRT (Water Damage Restoration Technician), ASD (Applied Structural Drying), and AMRT (Applied Microbial Remediation Technician). The company is licensed, insured, locally owned, and available 24/7. Services include water damage restoration, mold remediation, sewage cleanup, fire damage restoration, storm damage restoration, water leak detection, emergency board-up and tarping, contents restoration, and general contracting.
+Dry County Restoration is an IICRC-certified firm based in Corona, CA, serving Chino and the broader Inland Empire since 2020 (CA License 1083555). The company is licensed, insured, locally owned, and available 24/7. Services include water damage restoration, mold remediation, sewage cleanup, fire damage restoration, storm damage restoration, water leak detection, emergency board-up and tarping, contents restoration, and general contracting.

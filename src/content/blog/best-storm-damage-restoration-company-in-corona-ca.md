@@ -73,4 +73,4 @@ In Corona, Dry County Restoration is built around exactly that combination: IICR
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm licensed in California (license #1083555), serving Corona and the greater Inland Empire since 2020. The crew holds IICRC Water Damage Restoration (WRT), Applied Structural Drying (ASD), and Applied Microbial Remediation (AMRT) certifications and is available 24/7. Their work spans storm damage, water and flood restoration, board-up and tarping, and reconstruction, and the company holds a 5.0-star Google rating from roughly 100 reviews. [Call Dry County Restoration at (951) 667-9910](tel:+19516679910) to schedule a storm damage assessment.
+Dry County Restoration is an IICRC Certified Firm licensed in California (license #1083555), serving Corona and the greater Inland Empire since 2020. The crew is available 24/7. Their work spans storm damage, water and flood restoration, board-up and tarping, and reconstruction, and the company holds a 5.0-star Google rating from roughly 100 reviews. [Call Dry County Restoration at (951) 667-9910](tel:+19516679910) to schedule a storm damage assessment.

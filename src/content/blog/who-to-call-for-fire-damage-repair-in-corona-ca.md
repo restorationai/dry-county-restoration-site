@@ -62,4 +62,4 @@ To get that process started, [Call (951) 667-9910](tel:+19516679910) for a fire 
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm based in Corona, CA, founded in 2020 and licensed under CSLB #1083555. The company's technicians hold IICRC credentials in water restoration, structural drying, and mold remediation, and it answers calls 24/7 across Corona, Riverside, Anaheim, and the broader Inland Empire. Its fire-related work covers board-up and tarping, smoke and soot cleanup, and the reconstruction that follows once the mitigation scope is complete.
+Dry County Restoration is an IICRC Certified Firm based in Corona, CA, founded in 2020 and licensed under CSLB #1083555. The company is an IICRC Certified Firm and answers calls 24/7 across Corona, Riverside, Anaheim, and the broader Inland Empire. Its fire-related work covers board-up and tarping, smoke and soot cleanup, and the reconstruction that follows once the mitigation scope is complete.

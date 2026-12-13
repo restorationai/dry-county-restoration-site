@@ -20,7 +20,7 @@ state: "CA"
 service_display: "Mold Remediation"
 rendered: true
 ---
-Santa Ana's coastal-influenced climate, warm days, marine layer nights, and humidity that lingers in crawl spaces long after the morning fog burns off, creates conditions where mold can establish itself faster than most homeowners expect. A slow drip behind a stucco wall or a condensation problem in an older flat-roof addition doesn't just stay wet; in this climate, it colonizes. Dry County Restoration's IICRC AMRT-certified team handles mold remediation across Santa Ana, responding 24/7 from our Corona base.
+Santa Ana's coastal-influenced climate, warm days, marine layer nights, and humidity that lingers in crawl spaces long after the morning fog burns off, creates conditions where mold can establish itself faster than most homeowners expect. A slow drip behind a stucco wall or a condensation problem in an older flat-roof addition doesn't just stay wet; in this climate, it colonizes. Dry County Restoration's team handles mold remediation across Santa Ana, responding 24/7 from our Corona base.
 
 ## Why Santa Ana Properties See Mold Issues
 

@@ -58,4 +58,4 @@ Once the water is stopped and documented, scheduling a [water damage restoration
 
 **About the author**
 
-This guide was written with the Dry County Restoration team, an IICRC Certified Firm founded in 2020 and licensed in California (CSLB #1083555, [verify any contractor's license here](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx)). The crew holds IICRC credentials in water restoration (WRT) and structural drying (ASD) and answers calls 24/7 across Corona and the surrounding Inland Empire.
+This guide was written with the Dry County Restoration team, an IICRC Certified Firm founded in 2020 and licensed in California (CSLB #1083555, [verify any contractor's license here](https://www.cslb.ca.gov/OnlineServices/CheckLicenseII/CheckLicense.aspx)). The crew answers calls 24/7 across Corona and the surrounding Inland Empire.

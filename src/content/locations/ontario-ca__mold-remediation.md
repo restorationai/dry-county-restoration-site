@@ -36,7 +36,7 @@ Every job starts with a thorough inspection using moisture meters and thermal im
 
 Once the scope is clear, the crew establishes negative-pressure containment using 6-mil poly barriers and HEPA-filtered air scrubbers. This keeps spores from migrating to unaffected rooms during the removal process, critical in occupied homes. Affected porous materials (drywall, insulation, wood framing where necessary) are removed, bagged, and disposed of per California Department of Public Health guidelines. Non-porous surfaces are HEPA-vacuumed and treated with EPA-registered antimicrobial agents.
 
-Structural drying follows remediation. The team holds IICRC AMRT (Applied Microbial Remediation Technician) and ASD (Applied Structural Drying) certifications, which means the drying phase is documented and calibrated, not guesswork. Psychrometric readings are logged daily until materials reach target moisture content. When the remediation scope warrants it, we coordinate with an independent industrial hygienist for post-clearance air sampling before containment comes down.
+Structural drying follows remediation. The drying phase is documented and calibrated, not guesswork. Psychrometric readings are logged daily until materials reach target moisture content. When the remediation scope warrants it, we coordinate with an independent industrial hygienist for post-clearance air sampling before containment comes down.
 
 ## Reaching Ontario from Corona
 

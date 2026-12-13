@@ -78,7 +78,7 @@ Once the immediate hazard is cleared and the tarp or board-up is scheduled, the 
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the surrounding Inland Empire since 2020, holding California contractor license #1083555. Its crews carry IICRC credentials in water restoration (WRT), structural drying (ASD), and mold remediation (AMRT), and the company has been recognized among the best water damage restoration services in Corona, Riverside, Ontario, and Chino by Expertise.com. It answers calls 24/7 for storm damage, water damage, fire damage, mold, and related reconstruction work across Corona and nearby communities.
+Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the surrounding Inland Empire since 2020, holding California contractor license #1083555. The company has been recognized among the best water damage restoration services in Corona, Riverside, Ontario, and Chino by Expertise.com. It answers calls 24/7 for storm damage, water damage, fire damage, mold, and related reconstruction work across Corona and nearby communities.
 
 ## Video Transcript
 

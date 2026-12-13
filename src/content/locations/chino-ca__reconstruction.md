@@ -28,7 +28,7 @@ Chino sits in the Inland Empire's inland heat belt, where summer temperatures re
 
 ## Our Reconstruction Process in Chino
 
-We start every reconstruction job with a scope walk that separates structural work (framing, subfloor, load-bearing repairs) from finish work (drywall, paint, flooring, trim), because insurance carriers and permitting offices treat those categories differently. Demolition and debris removal come next, followed by rough-in inspection on anything touching electrical, plumbing, or structural framing before we close walls back up. Our crews hold IICRC certification across water (WRT) and structural drying (ASD) disciplines, which matters on reconstruction jobs that start as water or fire losses, since drying and mitigation have to be verified complete before rebuild framing goes back in. Final finish work, from drywall texture matching to flooring and paint, gets scheduled once inspections clear.
+We start every reconstruction job with a scope walk that separates structural work (framing, subfloor, load-bearing repairs) from finish work (drywall, paint, flooring, trim), because insurance carriers and permitting offices treat those categories differently. Demolition and debris removal come next, followed by rough-in inspection on anything touching electrical, plumbing, or structural framing before we close walls back up. Our crews handle the water and structural drying side too, which matters on reconstruction jobs that start as water or fire losses, since drying and mitigation have to be verified complete before rebuild framing goes back in. Final finish work, from drywall texture matching to flooring and paint, gets scheduled once inspections clear.
 
 ## Reaching Chino from Corona
 

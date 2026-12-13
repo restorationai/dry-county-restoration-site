@@ -24,7 +24,7 @@ video_transcript: "Your water heater just failed, and now there's water spreadin
 ---
 **TL;DR:** A water heater flood in a Corona home almost always needs two different calls: a licensed plumber to shut down and replace the failed tank, and a certified drying crew to pull water out of the slab, drywall, and baseboards before it spreads. Some restoration companies handle both halves on the same visit, which is the fastest path once a garage or closet floor is already standing in water.
 
-If your water heater let go in a Corona garage or a hallway closet and you're standing in an inch of water wondering who to dial first, the honest answer is usually both, and the fastest path is one call that covers both halves. Call Dry County Restoration at (951) 667-9910: the crew is a 24/7 IICRC Certified Firm (WRT, ASD) licensed in California, and coordinates the plumbing repair and the structural drying on the same visit instead of making you schedule two separate companies.
+If your water heater let go in a Corona garage or a hallway closet and you're standing in an inch of water wondering who to dial first, the honest answer is usually both, and the fastest path is one call that covers both halves. Call Dry County Restoration at (951) 667-9910: the crew is a 24/7 IICRC Certified Firm licensed in California, and coordinates the plumbing repair and the structural drying on the same visit instead of making you schedule two separate companies.
 
 ## What should you do in the first five minutes?
 
@@ -66,7 +66,7 @@ Once the valve and breaker are off and the damage is photographed, the next step
 
 **About Dry County Restoration**
 
-Founded in 2020 and based in Corona, the company is an IICRC Certified Firm carrying Water Damage Restoration (WRT) and Applied Structural Drying (ASD) credentials, licensed in California and available 24/7. Crews handle water heater flood cleanup, emergency plumbing, water damage restoration, and the full range of drying and reconstruction work across Corona, Riverside, and the surrounding Inland Empire.
+Founded in 2020 and based in Corona, the company is an IICRC Certified Firm, licensed in California and available 24/7. Crews handle water heater flood cleanup, emergency plumbing, water damage restoration, and the full range of drying and reconstruction work across Corona, Riverside, and the surrounding Inland Empire.
 
 **Need help now?** [Call Dry County Restoration at (951) 667-9910](tel:+19516679910).
 

@@ -68,4 +68,4 @@ Once the scope is written and the license is verified, the next step is simple: 
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm (WRT, ASD, AMRT) and licensed California general contractor (CSLB #1083555), founded in 2020 and based in Corona, CA, with a second office in Boerne, TX serving its own regional area. The Corona team handles water, fire, storm and mold mitigation alongside reconstruction and general contracting work across Corona, Riverside, Anaheim, Santa Ana and the surrounding Inland Empire, operating on a 24/7 basis.
+Dry County Restoration is an IICRC Certified Firm and licensed California general contractor (CSLB #1083555), founded in 2020 and based in Corona, CA, with a second office in Boerne, TX serving its own regional area. The Corona team handles water, fire, storm and mold mitigation alongside reconstruction and general contracting work across Corona, Riverside, Anaheim, Santa Ana and the surrounding Inland Empire, operating on a 24/7 basis.

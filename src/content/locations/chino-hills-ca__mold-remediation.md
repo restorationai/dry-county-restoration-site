@@ -20,7 +20,7 @@ state: "CA"
 service_display: "Mold Remediation"
 rendered: true
 ---
-Chino Hills sits in a geographic pocket where the Inland Valley heat, seasonal Santa Ana winds, and periodic atmospheric river storms create moisture swings that most coastal homeowners never experience. When a plumbing leak, a roof breach after a heavy rain event, or a slow HVAC condensate drip goes unaddressed, mold can establish a foothold within 24 to 48 hours, and in Chino Hills's warm interior climate, that timeline is not theoretical. Dry County Restoration's IICRC AMRT-certified team handles mold remediation across Chino Hills, responding around the clock from our Corona base.
+Chino Hills sits in a geographic pocket where the Inland Valley heat, seasonal Santa Ana winds, and periodic atmospheric river storms create moisture swings that most coastal homeowners never experience. When a plumbing leak, a roof breach after a heavy rain event, or a slow HVAC condensate drip goes unaddressed, mold can establish a foothold within 24 to 48 hours, and in Chino Hills's warm interior climate, that timeline is not theoretical. Dry County Restoration's team handles mold remediation across Chino Hills, responding around the clock from our Corona base.
 
 ## Why Chino Hills Properties See Mold Issues
 

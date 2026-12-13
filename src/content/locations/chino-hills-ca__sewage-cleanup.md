@@ -39,7 +39,7 @@ The process moves in a defined sequence:
 1. **Containment**, we isolate the affected area to prevent cross-contamination to adjacent rooms, using physical barriers and negative air pressure where the layout requires it.
 2. **Extraction**, truck-mounted extraction equipment removes standing sewage and saturated debris. Porous materials, drywall, insulation, carpet, subfloor, that have contacted Category 3 water are removed rather than dried in place, because drying does not render them safe.
 3. **Surface cleaning and disinfection**, structural surfaces are cleaned with EPA-registered disinfectants rated for sewage pathogens. This step is not optional and cannot be shortened.
-4. **Structural drying**, commercial desiccant and refrigerant dehumidifiers, along with high-velocity air movers, bring framing and sheathing to target moisture content before any reconstruction begins. Our IICRC ASD-certified technicians monitor readings daily.
+4. **Structural drying**, commercial desiccant and refrigerant dehumidifiers, along with high-velocity air movers, bring framing and sheathing to target moisture content before any reconstruction begins. Our technicians monitor readings daily.
 5. **Clearance documentation**, moisture readings and a written scope are provided to the homeowner and, when applicable, the insurance carrier.
 
 ## Reaching Chino Hills from Our Corona Base

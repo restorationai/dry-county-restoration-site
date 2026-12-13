@@ -20,7 +20,7 @@ state: "CA"
 service_display: "Water Damage Restoration"
 rendered: true
 ---
-Chino sits in the western end of the Inland Empire, where the Santa Ana winds dry out the air for months at a time, and then a single plumbing failure or washing machine supply line blowout can dump dozens of gallons into a slab-on-grade home before the water even reaches the hallway. That contrast between an arid climate and the hidden vulnerability of Chino's largely post-1970s tract housing is exactly why water damage here moves fast and punishes hesitation. Dry County Restoration responds 24/7 from its Corona base, and our IICRC-certified crews bring the equipment and training to stop the spread before it becomes a structural problem.
+Chino sits in the western end of the Inland Empire, where the Santa Ana winds dry out the air for months at a time, and then a single plumbing failure or washing machine supply line blowout can dump dozens of gallons into a slab-on-grade home before the water even reaches the hallway. That contrast between an arid climate and the hidden vulnerability of Chino's largely post-1970s tract housing is exactly why water damage here moves fast and punishes hesitation. Dry County Restoration responds 24/7 from its Corona base, and our crews bring the equipment and training to stop the spread before it becomes a structural problem.
 
 ## Why Chino Properties See Water Damage Differently
 

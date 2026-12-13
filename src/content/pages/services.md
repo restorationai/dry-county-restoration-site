@@ -27,7 +27,7 @@ Mitigation stops the damage. Reconstruction puts the property back together. Onc
 
 ## Specialty services
 
-Not every call is an emergency, but some problems quietly worsen when ignored. **Mold inspection and remediation**, performed by IICRC AMRT-certified technicians, addresses visible growth and the hidden colonization that can develop behind walls after a slow leak. **Odor removal** handles smoke, pet, and biological odors that survive surface cleaning, using equipment like hydroxyl generators and thermal fogging rather than masking agents. **Board-up and emergency securing** stabilizes a property after break-ins, vandalism, or storm damage until permanent repairs can begin.
+Not every call is an emergency, but some problems quietly worsen when ignored. **Mold inspection and remediation**, addresses visible growth and the hidden colonization that can develop behind walls after a slow leak. **Odor removal** handles smoke, pet, and biological odors that survive surface cleaning, using equipment like hydroxyl generators and thermal fogging rather than masking agents. **Board-up and emergency securing** stabilizes a property after break-ins, vandalism, or storm damage until permanent repairs can begin.
 
 ---
 

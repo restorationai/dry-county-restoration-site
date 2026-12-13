@@ -86,13 +86,13 @@ If you have found mold in your Chino Hills home, here is the practical sequence.
 4. Document everything with photos and written notes before any work begins.
 5. Notify your insurance carrier if the mold is linked to a water event, and ask for a claim number before remediation starts.
 
-Dry County Restoration provides 24/7 mold assessment and remediation services throughout Chino Hills and the surrounding Inland Empire. Their IICRC AMRT-certified technicians carry out full containment, removal, drying, and post-remediation verification, and they handle the insurance documentation process alongside the physical work. Request a mold assessment by calling (951) 667-9910.
+Dry County Restoration provides 24/7 mold assessment and remediation services throughout Chino Hills and the surrounding Inland Empire. Their technicians carry out full containment, removal, drying, and post-remediation verification, and they handle the insurance documentation process alongside the physical work. Request a mold assessment by calling (951) 667-9910.
 
 ---
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC-certified firm based in Corona, CA (license 1083555), serving Chino Hills, Riverside, Anaheim, Ontario, and the broader Inland Empire since 2020. The company holds IICRC certifications in mold remediation (AMRT), water damage restoration (WRT), and structural drying (ASD), and is OSHA trained. Services include mold remediation, water damage restoration, fire damage restoration, sewage cleanup, storm damage restoration, emergency board-up and tarping, contents restoration, air duct cleaning, carpet cleaning, and post-construction cleaning. Dry County is licensed, insured, and locally owned and operated.
+Dry County Restoration is an IICRC-certified firm based in Corona, CA (license 1083555), serving Chino Hills, Riverside, Anaheim, Ontario, and the broader Inland Empire since 2020. The company is an IICRC Certified Firm and is OSHA trained. Services include mold remediation, water damage restoration, fire damage restoration, sewage cleanup, storm damage restoration, emergency board-up and tarping, contents restoration, air duct cleaning, carpet cleaning, and post-construction cleaning. Dry County is licensed, insured, and locally owned and operated.
 
 ## Video Transcript
 

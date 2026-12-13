@@ -86,7 +86,7 @@ Getting a written scope before work starts, one that separates the detection fee
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the greater Inland Empire since 2020, holding California contractor license #1083555. Their technicians carry IICRC WRT, ASD, and AMRT certifications and handle water leak detection, emergency plumbing coordination, water damage restoration, and reconstruction for homeowners dealing with slab leaks and the damage they leave behind. [Call Dry County Restoration at (951) 667-9910](tel:+19516679910) to schedule a leak detection assessment.
+Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the greater Inland Empire since 2020, holding California contractor license #1083555. Their technicians handle water leak detection, emergency plumbing coordination, water damage restoration, and reconstruction for homeowners dealing with slab leaks and the damage they leave behind. [Call Dry County Restoration at (951) 667-9910](tel:+19516679910) to schedule a leak detection assessment.
 
 ## Video Transcript
 

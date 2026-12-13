@@ -60,6 +60,6 @@ If your home needs the kind of daily-monitored drying or remediation described a
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the surrounding Inland Empire since 2020, licensed under CSLB #1083555 and available 24/7. Their technicians hold IICRC credentials in water damage restoration, structural drying, and mold remediation, and the company handles water damage, mold, fire and smoke, storm, and reconstruction work across the region. This case study was prepared with the Dry County Restoration team by Bob Olson.
+Dry County Restoration is an IICRC Certified Firm serving Corona, CA and the surrounding Inland Empire since 2020, licensed under CSLB #1083555 and available 24/7. The company handles water damage, mold, fire and smoke, storm, and reconstruction work across the region. This case study was prepared with the Dry County Restoration team by Bob Olson.
 
 **Need help now?** [Call Dry County Restoration at (951) 667-9910](tel:+19516679910).

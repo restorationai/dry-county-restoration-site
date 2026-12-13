@@ -68,4 +68,4 @@ A burst pipe is really two separate jobs wearing one emergency: fix the pipe, th
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm (WRT, ASD, AMRT) holding California contractor license #1083555, serving Corona and the Inland Empire since 2020. The crew handles [water damage restoration](/services/water-damage-restoration/), [burst pipe cleanup](/services/burst-pipe-repair/), ceiling water damage repair, and leak detection across Corona, Riverside, and the surrounding service area, and answers calls 24/7.
+Dry County Restoration is an IICRC Certified Firm holding California contractor license #1083555, serving Corona and the Inland Empire since 2020. The crew handles [water damage restoration](/services/water-damage-restoration/), [burst pipe cleanup](/services/burst-pipe-repair/), ceiling water damage repair, and leak detection across Corona, Riverside, and the surrounding service area, and answers calls 24/7.

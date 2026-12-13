@@ -32,7 +32,7 @@ We start by ruling out the obvious: toilet flappers, irrigation valves, and wate
 
 ## Equipment & Methods We Use for Leak Detection
 
-Our technicians carry acoustic leak detectors, infrared thermal cameras, and moisture meters calibrated for both plaster and modern drywall assemblies, since Ontario has a mix of both depending on the decade a home was built. For slab leaks, we also use tracer gas detection when acoustic readings are inconclusive, which happens more often than homeowners expect on slabs poured over the clay-heavy soils found through much of the city. All of our water-related diagnostic and drying work follows IICRC S500 standards, and our technicians hold WRT and ASD certifications, so the detection process lines up with what most insurance carriers expect to see documented if the leak turns into a claim.
+Our technicians carry acoustic leak detectors, infrared thermal cameras, and moisture meters calibrated for both plaster and modern drywall assemblies, since Ontario has a mix of both depending on the decade a home was built. For slab leaks, we also use tracer gas detection when acoustic readings are inconclusive, which happens more often than homeowners expect on slabs poured over the clay-heavy soils found through much of the city. All of our water-related diagnostic and drying work follows IICRC S500 standards, so the detection process lines up with what most insurance carriers expect to see documented if the leak turns into a claim.
 
 ## Local note
 

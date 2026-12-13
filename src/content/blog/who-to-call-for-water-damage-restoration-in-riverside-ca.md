@@ -76,4 +76,4 @@ If water is spreading in your Riverside home right now, the call that matters mo
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm (WRT, ASD, AMRT) serving Corona, Riverside, and the surrounding Inland Empire since 2020, holding CSLB license #1083555. The company is licensed and insured, operates 24/7, and holds a 5.0-star Google rating from more than 90 reviews. Its crews handle water damage restoration, flood cleanup, burst pipe repair, water heater flood cleanup, leak detection, sewage cleanup, and the reconstruction work that follows, across the Riverside and Corona area.
+Dry County Restoration is an IICRC Certified Firm serving Corona, Riverside, and the surrounding Inland Empire since 2020, holding CSLB license #1083555. The company is licensed and insured, operates 24/7, and holds a 5.0-star Google rating from more than 90 reviews. Its crews handle water damage restoration, flood cleanup, burst pipe repair, water heater flood cleanup, leak detection, sewage cleanup, and the reconstruction work that follows, across the Riverside and Corona area.

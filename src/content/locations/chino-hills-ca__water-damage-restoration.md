@@ -20,7 +20,7 @@ state: "CA"
 service_display: "Water Damage Restoration"
 rendered: true
 ---
-Chino Hills sits on a ridge where the Chino Hills State Park meets the suburban grid of San Bernardino County, and the city's characteristic clay-heavy soils don't absorb water the way sandier ground does. When a supply line bursts behind a bathroom wall or a water heater fails in a garage, that moisture has nowhere to go, it pools, it wicks into framing, and it starts working on your home long before the smell gives it away. Dry County Restoration responds 24/7 to water damage calls throughout Chino Hills, bringing IICRC-certified crews and professional drying equipment directly to your door.
+Chino Hills sits on a ridge where the Chino Hills State Park meets the suburban grid of San Bernardino County, and the city's characteristic clay-heavy soils don't absorb water the way sandier ground does. When a supply line bursts behind a bathroom wall or a water heater fails in a garage, that moisture has nowhere to go, it pools, it wicks into framing, and it starts working on your home long before the smell gives it away. Dry County Restoration responds 24/7 to water damage calls throughout Chino Hills, bringing trained crews and professional drying equipment directly to your door.
 
 ## Why Chino Hills Properties See Water Damage Issues
 
@@ -34,7 +34,7 @@ Every job begins with a thorough moisture inspection using thermal imaging camer
 
 Once the scope is documented, we move to water extraction. Standing water is removed with truck-mounted or portable extraction units, and wet materials are assessed for salvageability. Structural drying follows the IICRC S500 standard: the number and placement of air movers and dehumidifiers is calculated based on the affected square footage, material types, and ambient conditions, not guesswork. Readings are logged daily so you and your insurance adjuster have a clear record of the drying progression.
 
-If building materials cannot be dried in place, saturated insulation, compromised drywall, buckled subfloor, we handle controlled demolition and debris removal as part of the mitigation scope. Our IICRC ASD (Applied Structural Drying) certification means the crew making those calls has been trained specifically in drying science, not just general construction.
+If building materials cannot be dried in place, saturated insulation, compromised drywall, buckled subfloor, we handle controlled demolition and debris removal as part of the mitigation scope. The crew making those calls is trained in drying science, not just general construction.
 
 ## Reaching Chino Hills from Corona
 

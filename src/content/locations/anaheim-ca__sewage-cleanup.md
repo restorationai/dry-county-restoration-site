@@ -20,7 +20,7 @@ state: "CA"
 service_display: "Sewage Cleanup and Sanitization"
 rendered: true
 ---
-Anaheim's aging sewer infrastructure, much of it laid down during the postwar housing boom that built out neighborhoods across the city in the 1950s and 1960s, creates conditions where a single root intrusion or grease blockage can push raw sewage back through floor drains, toilets, and utility sinks with almost no warning. When that happens, the clock starts immediately: Category 3 contaminated water carries bacteria, viruses, and pathogens that begin colonizing porous surfaces within hours. Dry County Restoration responds 24/7 from Corona, and our IICRC-certified crews carry the containment, extraction, and hospital-grade sanitization equipment to stop the damage before it compounds.
+Anaheim's aging sewer infrastructure, much of it laid down during the postwar housing boom that built out neighborhoods across the city in the 1950s and 1960s, creates conditions where a single root intrusion or grease blockage can push raw sewage back through floor drains, toilets, and utility sinks with almost no warning. When that happens, the clock starts immediately: Category 3 contaminated water carries bacteria, viruses, and pathogens that begin colonizing porous surfaces within hours. Dry County Restoration responds 24/7 from Corona, and our crews carry the containment, extraction, and hospital-grade sanitization equipment to stop the damage before it compounds.
 
 ## Why Anaheim Properties See Sewage Backup Issues
 

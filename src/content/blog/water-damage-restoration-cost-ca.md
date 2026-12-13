@@ -96,10 +96,10 @@ Once the source is stopped:
 
 Getting a written scope before work begins protects you. It tells you exactly what category and class the loss is, what materials are coming out, how many equipment days are planned, and what the rebuild phase involves. Never let a contractor start work without one.
 
-Call Dry County Restoration at (951) 667-9910 for a same-day moisture assessment. We are IICRC-certified for water damage restoration (WRT) and structural drying (ASD), licensed and insured in California (license 1083555), and have served Corona and Southern California since 2020.
+Call Dry County Restoration at (951) 667-9910 for a same-day moisture assessment. We are an IICRC Certified Firm, licensed and insured in California (license 1083555), and have served Corona and Southern California since 2020.
 
 ---
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC-certified firm serving Corona, Riverside, Anaheim, Ontario, and all of Southern California since 2020 (CA license 1083555). Their certified technicians hold IICRC credentials in Water Damage Restoration (WRT), Applied Structural Drying (ASD), and Applied Microbial Remediation (AMRT). Services include water damage restoration, mold remediation, fire damage restoration, sewage cleanup, storm damage restoration, emergency board-up and tarping, contents restoration, and general contracting for the rebuild phase.
+Dry County Restoration is an IICRC-certified firm serving Corona, Riverside, Anaheim, Ontario, and all of Southern California since 2020 (CA license 1083555). Services include water damage restoration, mold remediation, fire damage restoration, sewage cleanup, storm damage restoration, emergency board-up and tarping, contents restoration, and general contracting for the rebuild phase.

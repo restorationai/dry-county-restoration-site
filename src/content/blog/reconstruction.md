@@ -103,7 +103,7 @@ Dry County Restoration handles both mitigation and reconstruction under Californ
 
 **About Dry County Restoration**
 
-Dry County Restoration is an IICRC Certified Firm serving Fullerton, Corona, Riverside, Anaheim, and surrounding communities in Orange and Riverside counties since 2020. The company holds IICRC certifications in Water Damage Restoration (WRT), Applied Structural Drying (ASD), and Applied Microbial Remediation (AMRT), and is licensed and insured under California Contractor License 1083555. Services include water damage restoration, fire damage restoration, mold remediation, storm damage restoration, sewage cleanup, emergency board-up and tarping, contents restoration, and general contracting including post-loss reconstruction.
+Dry County Restoration is an IICRC Certified Firm serving Fullerton, Corona, Riverside, Anaheim, and surrounding communities in Orange and Riverside counties since 2020. The company is licensed and insured under California Contractor License 1083555. Services include water damage restoration, fire damage restoration, mold remediation, storm damage restoration, sewage cleanup, emergency board-up and tarping, contents restoration, and general contracting including post-loss reconstruction.
 
 ## Video Transcript
 
