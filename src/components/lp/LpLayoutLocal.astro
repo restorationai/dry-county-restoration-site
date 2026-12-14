@@ -1,0 +1,447 @@
+---
+/*
+ * AD LANDING PAGE, local-business variant ("local"), PPC lane 11-19.
+ * The v2 champion's look (white header, image hero, pink calls to action,
+ * floating call bar, Google Ads tag, click-to-call conversion, DNI swap,
+ * noindex) with NOTHING restoration-specific baked in: every heading, list,
+ * price and review comes from the lp-manifest entry, so a non-restoration
+ * client (Granite Ranch, an RV park) gets a page about its own business.
+ * Sections render only when the manifest gives them content.
+ */
+import "~/styles/global.css";
+import { brand } from "~/lib/brand";
+import { googleNameOr } from "~/lib/siteName";
+import Analytics from "~/components/Analytics.astro";
+import DniSwap from "~/components/DniSwap.astro";
+import { Phone, Star, Check, Quote } from "@lucide/astro";
+
+interface Rate { label: string; price: string; note?: string }
+interface Review { name: string; text: string }
+interface Step { title: string; body: string }
+interface Props {
+  h1: string;
+  metaTitle: string;
+  metaDescription: string;
+  heroSubtitle: string;
+  heroCta?: string;
+  serviceLabel: string;
+  city: string | null;
+  state: string | null;
+  heroTrust?: string[];
+  bodyContent: { heading: string; intro: string; bullets: string[]; callout: string | null };
+  rates?: { heading: string; items: Rate[]; footnote?: string };
+  why?: { heading: string; intro?: string; items: string[] };
+  reviews?: { heading: string; items: Review[] };
+  steps?: { heading: string; items: Step[] };
+  closing?: { heading: string; body: string };
+  heroImageUrl?: string;
+  featureImageUrl?: string;
+  closingImageUrl?: string;
+  // OFFER + GUARANTEE SLOT (Marketing 12-13, landing-page rule): filled ONLY with
+  // the client's own confirmed words (via CSM). Empty strings = nothing renders.
+  offer?: { headline?: string; detail?: string; terms?: string };
+  guarantee?: { text?: string; terms?: string };
+  // Lead form posting to the site's own /api/estimate (same handler, spam gates
+  // and x-rankai-test contract as the main site form). Absent = call-only page.
+  form?: { heading?: string; intro?: string; button?: string };
+  // Real Google reviews from brand.gbpReviews (synced by sync_brand_reviews.py).
+  // Used only when the entry has no reviews of its own.
+  brandReviews?: { heading?: string; max?: number };
+}
+
+const {
+  h1, metaTitle, metaDescription, heroSubtitle, heroCta = "Call Now", serviceLabel, city, state,
+  heroTrust = [], bodyContent, rates, why, steps, closing,
+  heroImageUrl, featureImageUrl, closingImageUrl, offer, guarantee, form, brandReviews,
+} = Astro.props;
+const offerOn = !!(offer && String(offer.headline || "").trim());
+const guaranteeOn = !!(guarantee && String(guarantee.text || "").trim());
+const gbpReviews = ((brand as any).gbpReviews ?? []) as { author: string; rating: number; text: string }[];
+const reviews = Astro.props.reviews ?? (brandReviews && gbpReviews.length > 0
+  ? {
+      heading: brandReviews.heading ?? "What Customers Say",
+      items: gbpReviews
+        .filter((r) => r.rating >= 5 && r.text && r.text.length >= 60)
+        .slice(0, brandReviews.max ?? 3)
+        .map((r) => ({ name: r.author, text: r.text })),
+    }
+  : undefined);
+const ratingLine = brandReviews && (brand as any).gbpRatingValue && (brand as any).gbpReviewCount
+  ? `${(brand as any).gbpRatingValue} stars from ${(brand as any).gbpReviewCount} Google reviews`
+  : "";
+
+const locationLabel = city && state ? `${city}, ${state}` : (city ?? "");
+const PINK = "#f01e5a";
+const gadsId = (brand as any).gadsId as string | undefined;
+const gadsCallConversionLabel = (brand as any).gadsCallConversionLabel as string | undefined;
+const displayPhone = (brand as any).adsTrackingPhone ?? brand.phone;
+const displayPhoneRaw = (brand as any).adsTrackingPhoneRaw ?? brand.phoneRaw;
+---
+
+<!doctype html>
+<html lang="en-US">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>{metaTitle}</title>
+    <meta name="description" content={metaDescription} />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    {gadsId && (
+      <>
+        <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${gadsId}`}></script>
+        <script is:inline define:vars={{ gadsId }}>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){ dataLayer.push(arguments); }
+          window.gtag = gtag;
+          gtag('js', new Date());
+          gtag('config', gadsId);
+        </script>
+      </>
+    )}
+    <Analytics />
+    <DniSwap />
+  </head>
+  <body class="min-h-screen flex flex-col bg-white font-sans antialiased">
+
+    <header class="bg-white border-b border-gray-200 px-6 py-3">
+      <div class="container-wide flex items-center justify-between">
+        <a href="/" aria-label={brand.displayName} class="no-underline flex items-center max-w-[55%] md:max-w-none">
+          {brand.logoUrl ? (
+            <img src={brand.logoUrl} alt={googleNameOr(brand.displayName)} class="h-9 md:h-11 w-auto shrink-0" loading="eager" />
+          ) : (
+            <span class="font-black uppercase tracking-tight leading-[1.05] text-sm md:text-lg text-gray-900">{brand.displayName}</span>
+          )}
+        </a>
+        <a href={`tel:${displayPhoneRaw}`} class="flex items-center gap-2 font-bold no-underline text-sm whitespace-nowrap" style={`color:${PINK}`}>
+          <Phone size={15} stroke-width={2.5} />
+          {displayPhone}
+        </a>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <section id="lp-hero" class="relative text-white overflow-hidden min-h-[70vh] flex items-center">
+        {heroImageUrl
+          ? (
+            <div class="absolute inset-0 z-0">
+              <img src={heroImageUrl} alt="" aria-hidden="true" class="w-full h-full object-cover object-center" />
+              <div class="absolute inset-0 bg-gray-950/45"></div>
+            </div>
+          )
+          : <div class="absolute inset-0 z-0 bg-gradient-to-br from-gray-900 via-gray-900 to-gray-800"></div>
+        }
+        <div class="relative z-10 container-wide py-20 md:py-24 text-center flex flex-col items-center w-full [text-shadow:0_1px_12px_rgba(0,0,0,0.55)]">
+          {locationLabel && (
+            <div class="text-base md:text-lg font-bold tracking-wide mb-5 pb-1 border-b-2" style={`border-color:${PINK}`}>{locationLabel}</div>
+          )}
+          <h1 class="text-4xl md:text-6xl font-black leading-[1.05] mb-6 text-white max-w-5xl">{h1}</h1>
+          <p class="text-xl md:text-2xl text-white/90 mb-8 max-w-3xl leading-snug">{heroSubtitle}</p>
+          <a href={`tel:${displayPhoneRaw}`}
+             class="inline-flex items-center justify-center gap-2 text-white font-bold text-lg px-12 py-5 rounded-md shadow-xl transition-transform hover:-translate-y-0.5 no-underline mb-4"
+             style={`background:${PINK}`}>
+            <Phone size={20} stroke-width={2.5} /> {heroCta}: {displayPhone}
+          </a>
+          {form && (
+            <a href="#lp-form" class="text-white font-semibold underline underline-offset-4 mb-6">Or request a call back</a>
+          )}
+          {reviews && reviews.items.length > 0 && (
+            <div class="flex flex-col items-center gap-1 mb-10">
+              <div class="flex items-center gap-1.5 text-yellow-400" aria-label="5 star reviews">
+                {[1,2,3,4,5].map(() => <Star size={22} fill="currentColor" stroke-width={0} />)}
+              </div>
+              {ratingLine && <span class="text-sm font-semibold text-white/90">{ratingLine}</span>}
+            </div>
+          )}
+          {heroTrust.length > 0 && (
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 w-full max-w-4xl">
+              {heroTrust.map((label) => (
+                <div class="flex flex-col items-center text-center gap-2">
+                  <Check size={26} stroke-width={2.5} style={`color:${PINK}`} />
+                  <span class="text-sm md:text-base font-semibold text-white">{label}</span>
+                </div>
+              ))}
+            </div>
+          )}
+        </div>
+      </section>
+
+      {(offerOn || guaranteeOn) && (
+        <section id="lp-offer" class="bg-white py-10 border-b border-gray-200">
+          <div class="container-wide grid gap-5 max-w-4xl mx-auto" style={offerOn && guaranteeOn ? "grid-template-columns:repeat(auto-fit,minmax(280px,1fr))" : ""}>
+            {offerOn && (
+              <div class="rounded-lg p-6 text-center border-2" style={`border-color:${PINK}`}>
+                <div class="text-2xl md:text-3xl font-black text-gray-900 mb-2">{offer!.headline}</div>
+                {offer!.detail && <p class="text-gray-700 m-0">{offer!.detail}</p>}
+                {offer!.terms && <p class="text-xs text-gray-500 mt-3 mb-0">{offer!.terms}</p>}
+              </div>
+            )}
+            {guaranteeOn && (
+              <div class="rounded-lg p-6 text-center bg-gray-50 border border-gray-200">
+                <div class="text-xl md:text-2xl font-black text-gray-900 mb-2">{guarantee!.text}</div>
+                {guarantee!.terms && <p class="text-xs text-gray-500 m-0">{guarantee!.terms}</p>}
+              </div>
+            )}
+          </div>
+        </section>
+      )}
+
+      {rates && rates.items.length > 0 && (
+        <section class="bg-gray-50 py-14 border-b border-gray-200">
+          <div class="container-wide text-center">
+            <h2 class="text-gray-900 text-2xl md:text-3xl font-black mb-8 mt-0">{rates.heading}</h2>
+            <div class="grid gap-5 sm:grid-cols-3 max-w-4xl mx-auto">
+              {rates.items.map((r) => (
+                <div class="bg-white rounded-lg border border-gray-200 p-6 flex flex-col items-center gap-1">
+                  <div class="text-sm font-bold uppercase tracking-wider text-gray-500">{r.label}</div>
+                  <div class="text-4xl font-black text-gray-900">{r.price}</div>
+                  {r.note && <div class="text-sm text-gray-500">{r.note}</div>}
+                </div>
+              ))}
+            </div>
+            {rates.footnote && <p class="text-sm text-gray-500 mt-5 mb-0">{rates.footnote}</p>}
+          </div>
+        </section>
+      )}
+
+      <section class="bg-gray-100 py-16 md:py-20">
+        <div class="container-wide grid md:grid-cols-2 gap-10 items-center">
+          <div class="aspect-[4/3] rounded-lg overflow-hidden bg-gray-200">
+            {featureImageUrl && <img src={featureImageUrl} alt={`${serviceLabel} at ${googleNameOr(brand.displayName)}`} class="w-full h-full object-cover" loading="lazy" />}
+          </div>
+          <div>
+            <h2 class="text-gray-900 text-2xl md:text-3xl font-black mb-4 mt-0 leading-tight">{bodyContent.heading}</h2>
+            <p class="text-gray-600 mb-6 leading-relaxed">{bodyContent.intro}</p>
+            <ul class="list-none p-0 m-0 mb-6 grid gap-3">
+              {bodyContent.bullets.map((b) => (
+                <li class="flex gap-3 items-start text-gray-800"><Check size={18} stroke-width={3} class="shrink-0 mt-1" style={`color:${PINK}`} /><span>{b}</span></li>
+              ))}
+            </ul>
+            <a href={`tel:${displayPhoneRaw}`} class="inline-flex items-center justify-center gap-2 text-white font-bold px-6 py-3 rounded-md text-sm no-underline" style={`background:${PINK}`}>
+              <Phone size={15} stroke-width={2.5} /> Call {displayPhone}
+            </a>
+          </div>
+        </div>
+      </section>
+
+      {why && why.items.length > 0 && (
+        <section class="bg-white py-16 md:py-20">
+          <div class="container-wide">
+            <h2 class="text-gray-900 text-2xl md:text-3xl font-black mb-3 mt-0 text-center">{why.heading}</h2>
+            {why.intro && <p class="text-gray-600 text-center max-w-2xl mx-auto mb-8">{why.intro}</p>}
+            <div class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3 max-w-5xl mx-auto">
+              {why.items.map((label) => (
+                <div class="flex gap-3 items-start bg-gray-50 rounded-lg p-4">
+                  <Check size={20} stroke-width={3} class="shrink-0 mt-0.5" style={`color:${PINK}`} />
+                  <span class="text-gray-800 font-semibold">{label}</span>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {reviews && reviews.items.length > 0 && (
+        <section class="bg-gray-100 py-16 md:py-20">
+          <div class="container-wide">
+            <h2 class="text-gray-900 text-2xl md:text-3xl font-black mb-8 mt-0 text-center">{reviews.heading}</h2>
+            <div class="grid gap-5 md:grid-cols-3 max-w-6xl mx-auto">
+              {reviews.items.map((r) => (
+                <figure class="bg-white rounded-lg p-6 m-0 flex flex-col gap-3">
+                  <Quote size={22} style={`color:${PINK}`} />
+                  <blockquote class="m-0 text-gray-700 leading-relaxed">{r.text}</blockquote>
+                  <figcaption class="text-sm font-bold text-gray-900">{r.name}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
+      {steps && steps.items.length > 0 && (
+        <section class="bg-white py-16 md:py-20">
+          <div class="container-wide">
+            <h2 class="text-gray-900 text-2xl md:text-3xl font-black mb-8 mt-0 text-center">{steps.heading}</h2>
+            <ol class="list-none p-0 m-0 grid gap-5 md:grid-cols-3 max-w-5xl mx-auto">
+              {steps.items.map((s, i) => (
+                <li class="bg-gray-50 rounded-lg p-6">
+                  <div class="w-9 h-9 rounded-full text-white font-black flex items-center justify-center mb-3" style={`background:${PINK}`}>{i + 1}</div>
+                  <h3 class="text-gray-900 text-lg font-black mt-0 mb-2">{s.title}</h3>
+                  <p class="text-gray-600 m-0 leading-relaxed">{s.body}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
+
+      {form && (
+        <section id="lp-form" class="bg-gray-100 py-16 md:py-20 scroll-mt-6">
+          <div class="container-wide max-w-xl mx-auto">
+            <h2 class="text-gray-900 text-2xl md:text-3xl font-black mb-2 mt-0 text-center">{form.heading ?? "Request a Call Back"}</h2>
+            <p class="text-gray-600 text-center mb-2">{form.intro ?? "Leave your details and we will call you back."}</p>
+            <p class="text-center mb-6">
+              <a href={`tel:${displayPhoneRaw}`} class="inline-flex items-center gap-2 font-bold no-underline" style={`color:${PINK}`}>
+                <Phone size={16} stroke-width={2.5} /> Fastest: call {displayPhone}
+              </a>
+            </p>
+            <form method="post" action="/api/estimate" data-lp-form novalidate class="grid gap-4 bg-white rounded-lg p-6 shadow-sm border border-gray-200">
+              <label class="grid gap-1 text-sm font-bold text-gray-700">Name *
+                <input type="text" name="name" required autocomplete="name" maxlength="120" class="rounded-md border border-gray-300 px-4 py-3 text-base font-normal text-gray-900" />
+              </label>
+              <label class="grid gap-1 text-sm font-bold text-gray-700">Phone *
+                <input type="tel" name="phone" required autocomplete="tel" maxlength="30" class="rounded-md border border-gray-300 px-4 py-3 text-base font-normal text-gray-900" />
+              </label>
+              <label class="grid gap-1 text-sm font-bold text-gray-700">City or ZIP *
+                <input type="text" name="city" required autocomplete="postal-code" maxlength="80" class="rounded-md border border-gray-300 px-4 py-3 text-base font-normal text-gray-900" />
+              </label>
+              <label class="grid gap-1 text-sm font-bold text-gray-700">Email (optional)
+                <input type="email" name="email" autocomplete="email" maxlength="160" class="rounded-md border border-gray-300 px-4 py-3 text-base font-normal text-gray-900" />
+              </label>
+              <label class="grid gap-1 text-sm font-bold text-gray-700">How can we help?
+                <textarea name="description" rows="3" maxlength="2000" class="rounded-md border border-gray-300 px-4 py-3 text-base font-normal text-gray-900"></textarea>
+              </label>
+              <div class="absolute -left-[9999px] top-auto w-px h-px overflow-hidden" aria-hidden="true">
+                <label>Company website <input type="text" name="company_website" tabindex="-1" autocomplete="off" /></label>
+              </div>
+              <input type="hidden" name="fets" value="" />
+              <input type="hidden" name="service" value={serviceLabel} />
+              {(brand as any).smsConsentEntity && (
+                <label class="flex items-start gap-2.5 text-xs leading-snug text-gray-600 cursor-pointer">
+                  <input type="checkbox" name="sms_consent" value="yes" class="mt-0.5 h-4 w-4 shrink-0" />
+                  <span>By checking this box, I consent to receive SMS messages from {(brand as any).smsConsentEntity} related to customer care (appointment reminders and updates about my request) at the phone number provided above. The SMS frequency may vary. Data rates may apply. For assistance reply HELP. Reply STOP to opt out of receiving text messages. Please review our <a href="/privacy/" class="underline">Privacy Policy</a> and <a href="/terms/" class="underline">Terms &amp; Conditions</a>.</span>
+                </label>
+              )}
+              <button type="submit" class="inline-flex items-center justify-center text-white font-bold text-lg px-8 py-4 rounded-md disabled:opacity-60" style={`background:${PINK}`}>{form.button ?? "Request a Call Back"}</button>
+              <p data-lp-status class="hidden m-0 rounded-md px-4 py-3 text-base font-medium" role="status" aria-live="polite"></p>
+            </form>
+          </div>
+        </section>
+      )}
+
+      <section class="relative overflow-hidden">
+        {closingImageUrl
+          ? (
+            <div class="absolute inset-0 z-0">
+              <img src={closingImageUrl} alt="" aria-hidden="true" class="w-full h-full object-cover object-center" />
+              <div class="absolute inset-0 bg-gray-950/60"></div>
+            </div>
+          )
+          : <div class="absolute inset-0 z-0 bg-gradient-to-br from-gray-800 to-gray-950"></div>
+        }
+        <div class="relative z-10 container-wide py-16 md:py-20 text-center text-white flex flex-col items-center">
+          <h2 class="text-white text-2xl md:text-3xl font-black mb-3 mt-0">{closing?.heading ?? bodyContent.heading}</h2>
+          <p class="text-white/85 max-w-2xl mb-6">{closing?.body ?? bodyContent.callout ?? ""}</p>
+          <a href={`tel:${displayPhoneRaw}`} class="inline-flex items-center gap-2 text-white font-bold px-8 py-4 rounded-md no-underline" style={`background:${PINK}`}>
+            <Phone size={16} stroke-width={2.5} /> Call {displayPhone}
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <footer class="bg-gray-950 text-white/40 text-xs py-8 px-6">
+      <div class="container-wide flex flex-col sm:flex-row justify-between items-center gap-2">
+        <span>© {new Date().getFullYear()} {brand.legalName ?? brand.displayName}. All rights reserved.</span>
+        <div class="flex gap-4">
+          <a href="/privacy/" class="text-white/40 hover:text-white/70 no-underline">Privacy Policy</a>
+          <a href="/terms/" class="text-white/40 hover:text-white/70 no-underline">Terms of Service</a>
+        </div>
+      </div>
+    </footer>
+
+    <div id="lp-floating-cta" class="fixed bottom-0 inset-x-0 z-50 translate-y-full transition-transform duration-300 ease-out bg-white border-t border-gray-200 shadow-[0_-4px_24px_rgba(0,0,0,0.12)]">
+      <div class="container-wide flex items-center justify-between py-3 gap-4">
+        <span class="text-sm md:text-base font-black text-gray-900">{brand.displayName}</span>
+        <a href={`tel:${displayPhoneRaw}`} class="inline-flex items-center gap-2 text-white font-bold px-5 md:px-8 py-3 rounded-md no-underline whitespace-nowrap" style={`background:${PINK}`}>
+          <Phone size={16} stroke-width={2.5} /> Call {displayPhone}
+        </a>
+      </div>
+    </div>
+
+    <script is:inline>
+      (function () {
+        var bar = document.getElementById('lp-floating-cta');
+        var hero = document.getElementById('lp-hero');
+        if (!bar || !hero) return;
+        if ('IntersectionObserver' in window) {
+          new IntersectionObserver(function (entries) {
+            bar.classList.toggle('translate-y-full', entries[0].isIntersecting);
+          }, { rootMargin: '-80px 0px 0px 0px', threshold: 0 }).observe(hero);
+        } else {
+          bar.classList.remove('translate-y-full');
+        }
+      })();
+    </script>
+
+    {form && (
+      <script is:inline define:vars={{ btnText: form.button ?? "Request a Call Back" }}>
+        (function () {
+          var form = document.querySelector("[data-lp-form]");
+          if (!form) return;
+          var ts = form.querySelector('input[name="fets"]');
+          if (ts) ts.value = String(Date.now());
+          var status = form.querySelector("[data-lp-status]");
+          var btn = form.querySelector('button[type="submit"]');
+          function show(msg, ok) {
+            status.textContent = msg;
+            status.className = "m-0 rounded-md px-4 py-3 text-base font-medium " +
+              (ok ? "bg-emerald-50 text-emerald-800 border border-emerald-200" : "bg-red-50 text-red-800 border border-red-200");
+          }
+          form.addEventListener("submit", function (e) {
+            e.preventDefault();
+            var data = {};
+            new FormData(form).forEach(function (v, k) { data[k] = v; });
+            if (!data.name || !data.phone || !data.city) {
+              show("Please fill in your name, phone, and city or ZIP so we can reach you.", false);
+              return;
+            }
+            if (data.service) {
+              data.description = ("[" + data.service + " ad page] " + (data.description || "")).trim();
+              delete data.service;
+            }
+            // attribution: the same source + click ids the DNI swap stores at landing
+            var q = new URLSearchParams(location.search), saved = null;
+            try { saved = JSON.parse(localStorage.getItem("rankai_src") || "null"); } catch (err) {}
+            data.lead_source = (window.rankaiSource && window.rankaiSource !== "default") ? window.rankaiSource : "lp";
+            ["utm_source", "utm_medium", "utm_campaign", "gclid", "msclkid", "fbclid"].forEach(function (k) {
+              var v = q.get(k) || (saved && saved.ids && saved.ids[k]);
+              if (v) data[k] = v;
+            });
+            data.landing_page = location.pathname;
+            if (document.referrer) data.referrer = document.referrer;
+            if (btn) { btn.disabled = true; btn.textContent = "Sending..."; }
+            fetch(form.getAttribute("action") || "/api/estimate", {
+              method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data),
+            })
+              .then(function (r) { return r.json().catch(function () { return {}; }).then(function (j) { return r.ok && j.ok !== false; }); })
+              .then(function (ok) {
+                if (ok) {
+                  show("Thanks, your request is in. We will call you back shortly.", true);
+                  form.reset();
+                  if (ts) ts.value = String(Date.now());
+                  try { if (typeof window.gtag === "function") window.gtag("event", "generate_lead", { form: "lp" }); } catch (err) {}
+                } else {
+                  show("Something went wrong sending your request. Please call us instead.", false);
+                }
+              })
+              .catch(function () { show("Something went wrong sending your request. Please call us instead.", false); })
+              .finally(function () { if (btn) { btn.disabled = false; btn.textContent = btnText; } });
+          });
+        })();
+      </script>
+    )}
+
+    {gadsCallConversionLabel && (
+      <script is:inline define:vars={{ label: gadsCallConversionLabel }}>
+        document.addEventListener('click', function (e) {
+          var link = e.target.closest && e.target.closest('a[href^="tel:"]');
+          if (link && typeof window.gtag === 'function') {
+            gtag('event', 'conversion', { send_to: label, transport_type: 'beacon' });
+          }
+        });
+      </script>
+    )}
+  </body>
+</html>

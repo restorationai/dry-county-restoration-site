@@ -84,5 +84,87 @@
   ],
   "heroImageUrl": "/images/hero-bg.webp",
   "featureImageUrl": "/images/services/water-leak-detection.webp"
+ },
+ {
+  "slug": "basement-flooding-cleanup-corona-ca",
+  "variant": "local",
+  "city": "Corona",
+  "state": "CA",
+  "intent": "city",
+  "h1": "Basement Flooding Cleanup in Corona, CA",
+  "metaTitle": "Basement Flooding Cleanup in Corona, CA | Dry County",
+  "metaDescription": "24/7 basement flooding cleanup in Corona, CA. Truck-mounted extraction, structural drying and moisture monitoring. Call (951) 667-9910.",
+  "heroSubtitle": "Standing water in your basement? We answer 24/7 with extraction equipment built for below-grade water.",
+  "heroCta": "Call Now",
+  "serviceLabel": "Basement Flooding Cleanup",
+  "heroTrust": [
+   "Open 24/7",
+   "Licensed & Insured",
+   "CA License #1083555",
+   "Written Scope First"
+  ],
+  "bodyContent": {
+   "heading": "Flooded Basement? Act Before It Soaks In",
+   "intro": "Standing water below grade soaks into concrete, block walls and framing fast. We answer 24/7 and bring truck-mounted extraction equipment built for below-grade water, not just surface moisture. We find the source, pull the water and dry the structure until the readings say it is dry.",
+   "bullets": [
+    "Submersible pumps clear standing water first",
+    "Water classified as Category 1, 2 or 3 under IICRC S500 guidelines",
+    "Commercial dehumidifiers sized to your basement",
+    "Penetrating moisture readings on concrete and block"
+   ],
+   "callout": null
+  },
+  "why": {
+   "heading": "Why Corona Homeowners Call Dry County Restoration",
+   "items": [
+    "We answer 24/7",
+    "Truck-mounted extraction for below-grade water",
+    "Daily moisture monitoring during drying",
+    "Final moisture check documented before rebuild",
+    "We work with all insurance carriers",
+    "Licensed and insured, CA License #1083555"
+   ]
+  },
+  "steps": {
+   "heading": "How Basement Cleanup Works",
+   "items": [
+    {
+     "title": "Find the Source",
+     "body": "We identify what is feeding the water and classify it as Category 1, 2 or 3."
+    },
+    {
+     "title": "Extract and Remove",
+     "body": "Pumps and extraction pull the water. Materials past saving get cut out and removed."
+    },
+    {
+     "title": "Dry and Verify",
+     "body": "Dehumidifiers and air movers run until deep moisture readings hit a dry standard."
+    }
+   ]
+  },
+  "closing": {
+   "heading": "Water in Your Basement Right Now?",
+   "body": "Stop walking through it and call (951) 667-9910. We answer 24/7 and serve Corona, Eastvale, Norco, Riverside and Chino Hills."
+  },
+  "heroImageUrl": "/images/hero-bg.webp",
+  "featureImageUrl": "/images/services/basement-flooding-cleanup.webp",
+  "offer": {
+   "headline": "",
+   "detail": "",
+   "terms": ""
+  },
+  "guarantee": {
+   "text": "",
+   "terms": ""
+  },
+  "offerSlot": "EMPTY until the client confirms an offer and guarantee (asked via CSM). Fill with the client's own words only; empty = nothing renders.",
+  "form": {
+   "heading": "Request a Call Back",
+   "button": "Request a Call Back"
+  },
+  "brandReviews": {
+   "heading": "What Customers Say",
+   "max": 3
+  }
  }
 ]
