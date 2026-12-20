@@ -271,6 +271,38 @@
   "modified": "2026-12-13",
   "published": "2026-08-10"
  },
+ "/service-areas/boerne-tx/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/boerne-tx/fire-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/boerne-tx/mold-remediation/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/boerne-tx/roofing/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/boerne-tx/water-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/boerne-tx/water-leak-detection/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/bulverde-tx/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/bulverde-tx/water-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
  "/service-areas/chino-ca/": {
   "modified": "2026-12-13",
   "published": "2026-08-10"
@@ -427,6 +459,14 @@
   "modified": "2026-12-13",
   "published": "2026-09-20"
  },
+ "/service-areas/fair-oaks-ranch-tx/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/fair-oaks-ranch-tx/roofing/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
  "/service-areas/fontana-ca/": {
   "modified": "2026-12-13",
   "published": "2026-09-21"
@@ -454,6 +494,10 @@
  "/service-areas/fontana-ca/water-damage-restoration/": {
   "modified": "2026-12-13",
   "published": "2026-09-21"
+ },
+ "/service-areas/fredericksburg-tx/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
  },
  "/service-areas/fullerton-ca/": {
   "modified": "2026-12-13",
@@ -507,6 +551,18 @@
   "modified": "2026-12-13",
   "published": "2026-08-10"
  },
+ "/service-areas/helotes-tx/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/helotes-tx/mold-remediation/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/helotes-tx/roofing/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
  "/service-areas/home-gardens-ca/": {
   "modified": "2026-12-13",
   "published": "2026-10-02"
@@ -542,6 +598,14 @@
  "/service-areas/jurupa-valley-ca/water-damage-restoration/": {
   "modified": "2026-12-13",
   "published": "2026-09-20"
+ },
+ "/service-areas/kerrville-tx/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/kerrville-tx/mold-remediation/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
  },
  "/service-areas/lake-mathews-ca/": {
   "modified": "2026-12-13",
@@ -599,6 +663,18 @@
   "modified": "2026-12-13",
   "published": "2026-10-03"
  },
+ "/service-areas/modjeska-ca/fire-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/modjeska-ca/smoke-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/modjeska-ca/storm-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
  "/service-areas/modjeska-ca/water-damage-restoration/": {
   "modified": "2026-12-13",
   "published": "2026-10-03"
@@ -622,6 +698,30 @@
  "/service-areas/montclair-ca/water-damage-restoration/": {
   "modified": "2026-12-13",
   "published": "2026-09-20"
+ },
+ "/service-areas/new-braunfels-tx/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/new-braunfels-tx/fire-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/new-braunfels-tx/mold-remediation/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/new-braunfels-tx/roofing/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/new-braunfels-tx/water-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/new-braunfels-tx/water-leak-detection/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
  },
  "/service-areas/norco-ca/": {
   "modified": "2026-12-13",
@@ -842,6 +942,50 @@
  "/service-areas/riverside-ca/water-leak-detection/": {
   "modified": "2026-12-13",
   "published": "2026-09-23"
+ },
+ "/service-areas/san-antonio-tx/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/basement-remodeling/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/emergency-board-up-tarping/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/fire-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/mold-remediation/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/roofing/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/sewage-cleanup/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/smoke-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/water-damage-restoration/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/water-heater-flood-cleanup/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
+ },
+ "/service-areas/san-antonio-tx/water-leak-detection/": {
+  "modified": "2026-12-20",
+  "published": "2026-12-20"
  },
  "/service-areas/santa-ana-ca/": {
   "modified": "2026-12-13",
