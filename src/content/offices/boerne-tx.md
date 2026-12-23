@@ -33,6 +33,8 @@ internal_links: []
 breadcrumb: [{"name": "Home", "url": "/"}, {"name": "Service Areas", "url": "/service-areas/"}, {"name": "Boerne, TX Office"}]
 faq: []
 generated_at: "2026-11-15T15:21:49.849795+00:00"
+gbp_rating_value: "5.0"
+gbp_review_count: "6"
 ---
 This is the Boerne, TX office of Dry County Restoration, doing business here as Dry County Restoration, LLC. You can find us at 1415 E. Blanco, Ste. 92, Boerne, TX 78006, and the office's direct line is [(830) 357-7168](tel:+18303577168).
 
