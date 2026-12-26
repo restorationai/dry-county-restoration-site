@@ -41,7 +41,9 @@
     "Fire Damage Cleanup Repair"
   ],
   "flood-damage-restoration": [
-    "Flood Restoration"
+    "Emergency Flood Cleanup",
+    "Flood Restoration",
+    "Flood Water Removal"
   ],
   "general-contracting": [
     "Bathroom Remodeler",
