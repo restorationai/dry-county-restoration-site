@@ -40,7 +40,9 @@
    }
   ],
   "heroImageUrl": "/images/hero-bg.webp",
-  "featureImageUrl": "/images/services/water-damage-restoration.webp"
+  "featureImageUrl": "/images/services/water-damage-restoration.webp",
+  "supportImageUrl": "/images/team.webp",
+  "closingImageUrl": "/images/services.webp"
  },
  {
   "slug": "water-leak-detection-corona-ca",
@@ -83,7 +85,9 @@
    }
   ],
   "heroImageUrl": "/images/hero-bg.webp",
-  "featureImageUrl": "/images/services/water-leak-detection.webp"
+  "featureImageUrl": "/images/services/water-leak-detection.webp",
+  "supportImageUrl": "/images/team.webp",
+  "closingImageUrl": "/images/services.webp"
  },
  {
   "slug": "basement-flooding-cleanup-corona-ca",
@@ -165,6 +169,8 @@
   "brandReviews": {
    "heading": "What Customers Say",
    "max": 3
-  }
+  },
+  "supportImageUrl": "/images/team.webp",
+  "closingImageUrl": "/images/services.webp"
  }
 ]
