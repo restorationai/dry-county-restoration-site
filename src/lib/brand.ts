@@ -84,12 +84,12 @@ export const brand = {
   gbpRatingValue: "5.0",
   gbpReviewCount: "104",
   gbpReviews: [
+    { author: "Kelli", rating: 5, text: "This evening, my husband and I came home to a water leak around 6:30 p.m., with water leaking from our second floor down into our laundry room. One of our neighbors suggested we call Dry County Restoration for water remediation. I called, and one of the owners, Stephen Gimenez, answered the phone…", when: "December 2026" },
     { author: "Jose", rating: 5, text: "Really glad to learn mopping it up myself only traps moisture.", when: "November 2026" },
     { author: "No", rating: 5, text: "We've got an older rental with questionable wiring and aging plumbing, so I wanted to understand what actually drives a general contracting bill before we touch anything. Talking with the team here I got a clear sense of how permits and prep work factor into the final number instead of just…", when: "November 2026" },
     { author: "William", rating: 5, text: "A guy from Dry County Restoration mentioned a leak job where the homeowner noticed a damp spot creeping up one kitchen wall for weeks before calling anyone. Once his crew got behind the cabinets they found a supply line had been weeping slowly for months, enough to warp the wood underneath. He told…", when: "November 2026" },
     { author: "Bren", rating: 5, text: "Straightforward, friendly, and helpful!", when: "November 2026" },
     { author: "Isaac", rating: 5, text: "The Bussniess is Awesome thanks again !", when: "November 2026" },
-    { author: "Marco", rating: 5, text: "Good energy drink steady energy", when: "November 2026" },
   ] as { author: string; rating: number; text: string; when: string }[],
   tagline: "24/7 restoration services in Corona, CA.",
   ctaLabel: "24/7 Emergency Line",
