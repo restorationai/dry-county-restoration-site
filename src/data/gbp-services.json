@@ -4,6 +4,7 @@
     "HVAC Cleaning"
   ],
   "basement-flooding-cleanup": [
+    "Basement Dehumidification",
     "Basement Flood Cleanup",
     "Flooded Basement Cleanup",
     "Sump Pump Failure Cleanup"
@@ -68,6 +69,7 @@
     "Black Mold Removal",
     "Crawl Space Mold Removal",
     "Emergency Mold Removal",
+    "HEPA Vacuuming",
     "Mold Cleaning",
     "Mold Damage",
     "Mold Damage Restoration",
@@ -78,8 +80,10 @@
     "Water Damage Mold Removal"
   ],
   "odor-removal": [
+    "Cigarette Smoke Odor Removal",
     "Deodorization",
     "Odor Control & Deodorization",
+    "Pet Odor Removal",
     "Smoke Odor Removal"
   ],
   "reconstruction": [
@@ -101,11 +105,13 @@
   ],
   "roofing": [
     "Leaky Roof",
+    "Metal Roofing",
     "Roof Installation",
     "Roof Leak Detection",
     "Roof Leak Water Damage",
     "Roof Replacement",
     "Roofing Contractor",
+    "Shingle Roofing",
     "Water Damage Roofing"
   ],
   "sewage-cleanup": [
@@ -133,6 +139,7 @@
     "Carpet Water Damage",
     "Carpet Water Extraction",
     "Crawl Space Water Removal",
+    "Dehumidification",
     "Drying Out Water Damage",
     "Floor Dry",
     "Free Water Damage Assessment",

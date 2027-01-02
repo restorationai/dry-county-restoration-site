@@ -70,7 +70,7 @@ Homeowners insurance usually covers sudden, accidental water damage, a burst pip
 
 Once moisture readings confirm the room is dry, the next step is deciding what gets rebuilt versus repaired. Baseboards, drywall, and flooring that were removed during drying need to be replaced, and this is also the point where homeowners sometimes choose to finish or upgrade a below-grade room that was unfinished before the flood, since the materials are already exposed. If you're at this stage, [who to call to rebuild after water damage in Corona](/blog/who-to-call-to-rebuild-after-water-damage-in-corona-ca/) walks through that handoff in more detail.
 
-If your below-grade room is still standing water right now, the fastest path forward is getting a crew on-site to extract and start the moisture map before more material gets wet. [Request a basement flooding assessment](/services/basement-flooding-cleanup/) or call (951) 667-9910 to get a technician out.
+If your below-grade room is still standing water right now, the fastest path forward is getting a crew on-site to extract and start the moisture map before more material gets wet. Request an assessment for [flooded basement cleanup in Corona](/services/basement-flooding-cleanup/) or call (951) 667-9910 to get a technician out.
 
 ---
 
